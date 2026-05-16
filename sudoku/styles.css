@@ -1,0 +1,185 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:#f5f0e8;
+  color:#1a1208;
+  padding:20px;
+}
+
+header{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.title{
+  font-size:3rem;
+  font-family:'Playfair Display',serif;
+}
+
+.subtitle{
+  color:#555;
+}
+
+.top-controls{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+.difficulty-tabs{
+  display:flex;
+  border:1px solid #999;
+  overflow:hidden;
+  border-radius:6px;
+}
+
+.diff-tab{
+  padding:10px 20px;
+  border:none;
+  cursor:pointer;
+  background:white;
+}
+
+.diff-tab.active{
+  background:#111;
+  color:white;
+}
+
+.btn{
+  padding:10px 20px;
+  border:none;
+  background:#c8401a;
+  color:white;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.grid-wrapper{
+  background:white;
+  padding:10px;
+  border:3px solid #333;
+}
+
+.sudoku-grid{
+  width:min(90vw,450px);
+  height:min(90vw,450px);
+
+  display:grid;
+  grid-template-columns:repeat(9,1fr);
+  grid-template-rows:repeat(9,1fr);
+}
+
+.cell{
+  border:1px solid #bbb;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:1.3rem;
+  font-weight:bold;
+  cursor:pointer;
+  background:white;
+}
+
+.cell.selected{
+  background:#f0e6d3;
+}
+
+.cell.given{
+  background:#eee;
+}
+
+.cell.user{
+  color:#c8401a;
+}
+
+.cell.error{
+  background:#ffdede;
+  color:red;
+}
+
+.sidebar{
+  width:200px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.panel{
+  background:white;
+  padding:15px;
+  border:1px solid #ccc;
+}
+
+.panel h3{
+  margin-bottom:10px;
+}
+
+#timer-display{
+  font-size:2rem;
+  text-align:center;
+}
+
+.numpad{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:5px;
+}
+
+.num-btn,
+.erase-btn,
+.action-btn{
+  padding:12px;
+  cursor:pointer;
+  border:none;
+  background:#222;
+  color:white;
+}
+
+.erase-btn{
+  grid-column:span 3;
+  background:#c8401a;
+}
+
+.action-btn{
+  width:100%;
+  margin-bottom:10px;
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.5);
+
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.overlay.show{
+  display:flex;
+}
+
+.win-card{
+  background:white;
+  padding:40px;
+  text-align:center;
+  border-radius:10px;
+}
+
+.win-card h2{
+  margin-bottom:20px;
+}

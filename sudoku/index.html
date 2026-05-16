@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sudoku Game</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1 class="title">SUDOKU</h1>
+  <p class="subtitle">The Logic of Solitude</p>
+</header>
+
+<div class="top-controls">
+
+  <div class="difficulty-tabs">
+    <button class="diff-tab active" data-diff="easy">Easy</button>
+    <button class="diff-tab" data-diff="medium">Medium</button>
+    <button class="diff-tab" data-diff="hard">Hard</button>
+  </div>
+
+  <button id="new-game-btn" class="btn">
+    New Game
+  </button>
+
+</div>
+
+<div class="container">
+
+  <div class="grid-wrapper">
+    <div id="sudoku-grid" class="sudoku-grid"></div>
+  </div>
+
+  <div class="sidebar">
+
+    <div class="panel">
+      <h3>Timer</h3>
+      <div id="timer-display">00:00</div>
+    </div>
+
+    <div class="panel">
+      <h3>Stats</h3>
+
+      <p>
+        Mistakes:
+        <span id="mistakes-count">0</span>
+      </p>
+
+      <p>
+        Filled:
+        <span id="filled-count">0/81</span>
+      </p>
+    </div>
+
+    <div class="panel">
+
+      <h3>Numbers</h3>
+
+      <div id="numpad" class="numpad">
+
+        <button class="num-btn" data-num="1">1</button>
+        <button class="num-btn" data-num="2">2</button>
+        <button class="num-btn" data-num="3">3</button>
+        <button class="num-btn" data-num="4">4</button>
+        <button class="num-btn" data-num="5">5</button>
+        <button class="num-btn" data-num="6">6</button>
+        <button class="num-btn" data-num="7">7</button>
+        <button class="num-btn" data-num="8">8</button>
+        <button class="num-btn" data-num="9">9</button>
+
+        <button class="erase-btn" data-num="0">
+          Erase
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="panel">
+
+      <button id="solve-btn" class="action-btn">
+        Auto Solve
+      </button>
+
+      <button id="reset-btn" class="action-btn">
+        Reset
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div id="win-overlay" class="overlay">
+
+  <div class="win-card">
+
+    <h2>You Won!</h2>
+
+    <p>
+      Time:
+      <span id="win-time"></span>
+    </p>
+
+    <p>
+      Mistakes:
+      <span id="win-mistakes"></span>
+    </p>
+
+    <button id="play-again-btn" class="btn">
+      Play Again
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
